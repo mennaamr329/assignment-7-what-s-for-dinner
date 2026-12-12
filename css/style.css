@@ -1,0 +1,238 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Mulish", sans-serif;
+
+  background-color: #FFFBEA;
+}
+
+:root {
+  --paragraph-size: 14px;
+  --paragraph-line-height: 20px;
+  --paragraph-color: #6a7282;
+
+
+}
+
+/* navbar */
+nav{
+ margin-bottom: 50px;
+}
+.navbar{
+  background-color: white;
+  padding: 10px 20px;
+   
+}
+.navbar-brand {
+  margin: 0;
+}
+
+.icon i {
+  color: white;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  padding: 5px;
+  margin: 10px;
+  background: linear-gradient(to top, #FD4029, #FF5900)
+}
+
+.nav-item i {
+  color: #4A5565;
+}
+
+.nav-item i:hover {
+  color: #F54900;
+}
+a{
+  color: #4A5565;
+}
+a span:hover{
+  color: #F54900;
+}
+
+.user-img-profile {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.user-img {
+  border: 3px solid #FFC283;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  margin:20px;
+  margin-left: 0;
+}
+h1.navbar-brand {
+  color: #101828;
+}
+@media (max-width: 576px) {
+  h1.navbar-brand {
+    font-size: 18px;
+    line-height: 28px;
+   
+  }
+}
+
+@media (min-width: 577px) and (max-width: 1400px) {
+  h1.navbar-brand {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+p.navbar-brand {
+  font-size: var(--paragraph-size);
+  line-height: var(--paragraph-line-height);
+  color: var(--paragraph-color);
+}
+
+
+/* food cort */
+
+.food-img{
+  margin-top: 100px;
+  border-top-left-radius: 30px; 
+  border-bottom-left-radius: 30px; 
+  background-color: white;
+}
+.food-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-top-left-radius: 40px; 
+   border-bottom-left-radius: 40px; 
+}
+.food-decrip{
+  top: 30px;
+  left: 20px;
+}
+.descrip{
+  bottom: 12%;
+  width: 90%;
+  left: 20px;
+  right: 20px;
+ 
+}
+.nav-pills i {
+  color: #f54900;
+ 
+}
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+  background-color:transparent;
+  color: #F54900;
+  border-bottom: 2px solid #F54900;
+}
+.nav-pills .nav-link {
+  border-radius: 0;
+  color: #4A5565;
+  font-size: var(--paragraph-size);
+  line-height: var(--paragraph-line-height);
+  padding: 10px 20px;
+  margin-right: 10px;
+ 
+}
+.nav-pills .nav-link:hover {
+  color: #F54900;
+  border-bottom: 2px solid #F54900;
+}
+.alert-danger{
+  border-left:4px solid #FB2C36 ;
+}
+.right-square .fa-square{
+ color: #FFD6A7;
+}
+.intermediate ,
+.italian{
+ font-size: 12px;
+  line-height: 16px;
+}
+
+.intermediate{
+  color: #008236;
+  background-color: #DBFCE7;
+}
+.italian{
+    color: #1447E6;
+  background-color: #DBEAFE;
+}
+ul.unstyled-list{
+  border:1px solid #E2E8F0;
+  padding: 10px;
+  background-color: #FFF9EB; 
+}
+
+.number-badge{
+  width: 30px;
+  height: 30px;
+  background-color: #F54900;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+span.number-rectangle{
+  width: 35px;
+  height: 35px;
+  background-color: #F54900;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  margin-right: 15px;
+  flex-shrink: 0;
+  flex-grow: 0;
+
+} 
+.right-info{
+  margin-top: 100px;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+.calory,
+.protein ,
+.carbohydrates ,
+.fat
+{
+  background-color: #F9FAFB;
+}
+.calory .fa-stack-2x {
+  color: #FFEDD4;
+}
+.protein .fa-stack-2x {
+  color: #DBEAFE;
+}
+.carbohydrates .fa-stack-2x {
+  color: #FEF9C2;
+}
+.fat .fa-stack-2x {
+  color: #FFE2E2;
+}
+.alert-warning{
+  border-left: 3px solid #FFB900;
+}
+.alert-warning .fa-circle {
+  color: #E17100;
+}
+
+#addBtn{
+  background: linear-gradient(to right,#FF6500,#FB3135);
+  transition: all .5s linear;
+}
+#addBtn:hover{
+  background: linear-gradient(to right,#F44600,#E80006);
+  transform:translate(-10px) ;
+}
